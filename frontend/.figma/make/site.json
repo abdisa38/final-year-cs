@@ -1,0 +1,10 @@
+{
+  "description": "An AI-enabled research platform for Madda Walabu University students and staff to manage projects, collaborate on supervision, track progress, and discover academic resources.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
